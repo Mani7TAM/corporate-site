@@ -1,0 +1,12 @@
+<section class="hero" [class.has-image]="backgroundImage" [style.backgroundImage]="backgroundImage ? 'url(' + backgroundImage + ')' : ''">
+  <div class="hero-overlay" *ngIf="overlay && backgroundImage"></div>
+  <div class="container">
+    <div class="hero-content fade-in">
+      <h1 class="hero-title">{{ title }}</h1>
+      <p class="hero-subtitle" *ngIf="subtitle">{{ subtitle }}</p>
+      <div class="hero-actions" *ngIf="ctaText && ctaLink">
+        <a [routerLink]="ctaLink" class="btn btn-primary btn-lg">{{ ctaText }}</a>
+      </div>
+    </div>
+  </div>
+</section>

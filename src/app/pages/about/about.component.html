@@ -1,0 +1,63 @@
+<app-hero 
+  title="About CorporatePro" 
+  subtitle="We are a team of passionate professionals dedicated to helping businesses thrive in the digital age.">
+</app-hero>
+
+<section class="section">
+  <div class="container">
+    <div class="content-grid">
+      <div class="content-text">
+        <h2>Our Story</h2>
+        <p>
+          Founded in 2010, CorporatePro has grown from a small consulting firm to a leading provider 
+          of enterprise solutions. Our journey has been driven by a commitment to excellence and a 
+          passion for innovation.
+        </p>
+        <p>
+          Today, we serve over 500 clients worldwide, from startups to Fortune 500 companies, helping 
+          them navigate digital transformation, optimize operations, and achieve sustainable growth.
+        </p>
+      </div>
+      <div class="content-image">
+        <div class="placeholder-image">
+          <span>🏢</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-gray">
+  <div class="container">
+    <h2 class="section-title">Our Values</h2>
+    <p class="section-subtitle">
+      The principles that guide everything we do
+    </p>
+    
+    <div class="grid grid-cols-4">
+      <div class="value-card card" *ngFor="let value of values">
+        <h3 class="value-title">{{ value.title }}</h3>
+        <p class="value-description">{{ value.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Leadership Team</h2>
+    <p class="section-subtitle">
+      Meet the experts driving our vision forward
+    </p>
+    
+    <div class="grid grid-cols-4">
+      <div class="team-card" *ngFor="let member of team">
+        <div class="team-avatar">
+          <span>{{ member.initials }}</span>
+        </div>
+        <h3 class="team-name">{{ member.name }}</h3>
+        <p class="team-role">{{ member.role }}</p>
+      </div>
+    </div>
+  </div>
+</section>

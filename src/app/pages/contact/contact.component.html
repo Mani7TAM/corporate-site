@@ -1,0 +1,47 @@
+<app-hero 
+  title="Get in Touch" 
+  subtitle="Have a project in mind? We'd love to hear from you. Let's discuss how we can help your business grow.">
+</app-hero>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>Let's Talk</h2>
+        <p class="contact-intro">
+          Whether you have a question about our services, pricing, or anything else, 
+          our team is ready to answer all your questions.
+        </p>
+
+        <div class="info-cards">
+          <div class="info-card" *ngFor="let info of contactInfo">
+            <div class="info-icon">{{ info.icon }}</div>
+            <div class="info-content">
+              <h4>{{ info.title }}</h4>
+              <a *ngIf="info.link" [href]="info.link">{{ info.value }}</a>
+              <span *ngIf="!info.link">{{ info.value }}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="offices-section">
+          <h3>Our Offices</h3>
+          <div class="office-list">
+            <div class="office-item" *ngFor="let office of offices">
+              <h4>{{ office.city }}</h4>
+              <p>{{ office.address }}</p>
+              <p class="office-country">{{ office.country }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrapper">
+        <div class="form-card">
+          <h3>Send Us a Message</h3>
+          <app-contact-form></app-contact-form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

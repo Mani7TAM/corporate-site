@@ -1,0 +1,45 @@
+<app-hero 
+  title="Transform Your Business with Innovation" 
+  subtitle="We deliver strategic solutions that drive growth, efficiency, and digital transformation for modern enterprises."
+  ctaText="Get Started"
+  ctaLink="/contact">
+</app-hero>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">
+      Comprehensive solutions tailored to meet your business objectives
+    </p>
+    
+    <div class="grid grid-cols-4">
+      <app-service-card 
+        *ngFor="let service of services" 
+        [service]="service">
+      </app-service-card>
+    </div>
+  </div>
+</section>
+
+<section class="section section-gray">
+  <div class="container">
+    <h2 class="section-title">Trusted by Leading Organizations</h2>
+    
+    <div class="stats-grid">
+      <div class="stat-item fade-in" *ngFor="let stat of stats">
+        <div class="stat-value">{{ stat.value }}</div>
+        <div class="stat-label">{{ stat.label }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-section">
+  <div class="container">
+    <div class="cta-content">
+      <h2>Ready to Get Started?</h2>
+      <p>Let's discuss how we can help transform your business</p>
+      <a routerLink="/contact" class="btn btn-primary btn-lg">Contact Us Today</a>
+    </div>
+  </div>
+</section>
